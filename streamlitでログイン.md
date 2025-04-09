@@ -94,7 +94,7 @@ credentials:
 
 # Streamlitの実行
 
-user_info.csv のidとpassword
+- user_info.csv のusernameとpasswordでログイン
 
 ```{python}
 """
