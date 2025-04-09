@@ -14,15 +14,15 @@ pip install sendgrid
 ただし，リポジトリ自体を公開していたら，ファイルの内容も公開されるので，private に設定する．
 `st.secrets["gmail"]`で取り出し可能．
 
-gmailで2段階認証を設定しているときは，アプリパスワードを生成する．
-
-https://myaccount.google.com/apppasswords
-
 ```
 # ./streamlit/secrets.toml
 gmail = "hogehoge@gmail.com"
 password = "hogehoge_password"
 ```
+
+gmailで2段階認証を設定しているときは，アプリパスワードを生成する．
+
+https://myaccount.google.com/apppasswords
 
 # Stremalit起動
 
