@@ -1,4 +1,4 @@
-参考 https://qiita.com/bassan/items/ed6d821e5ef680a20872
+元ネタ https://qiita.com/bassan/items/ed6d821e5ef680a20872
 
 # 準備
 
