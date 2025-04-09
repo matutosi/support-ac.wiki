@@ -1,3 +1,5 @@
+参考 https://qiita.com/bassan/items/ed6d821e5ef680a20872
+
 # 準備
 
 - ユーザ名とパスワードのファイル(user_info.csv)
@@ -35,7 +37,6 @@ credentials:
 パスワードからハッシュ値を生成
 ハッシュ値は公開しても，パスワード自体は分からない
 
-参考 https://qiita.com/bassan/items/ed6d821e5ef680a20872
 修正箇所
 ・パスワードのハッシュ化部分は，エラーのため修正(以下の部分)
   user["password"] = Hasher.hash(user["password"])
