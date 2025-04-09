@@ -126,7 +126,7 @@ authenticator.login()
 if st.session_state["authentication_status"]:
     ## ログイン成功
     with st.sidebar:
-        st.markdown(f'## Welcome *{st.session_state["name"]}*')
+        st.markdown(f'## Welcome *{st.session_state["username"]}*')
         authenticator.logout('Logout', 'sidebar')
         st.divider()
     st.write('# ログインしました!')
