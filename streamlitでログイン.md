@@ -2,6 +2,13 @@
 
 # 準備
 
+- ライブラリのインストール
+
+```
+pip install streamlit
+pip install streamlit-authenticator
+```
+
 - ユーザ名とパスワードのファイル(user_info.csv)
 - ハッシュ値の保存用ファイル(config.yaml)
 - create_yaml.py でハッシュ値の生成(config.yamlに追記される)
