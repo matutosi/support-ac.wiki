@@ -1,6 +1,4 @@
-# streamlitでログイン
-
-## 準備
+# 準備
 
 - ユーザ名とパスワードのファイル(user_info.csv)
 - ハッシュ値の保存用ファイル(config.yaml)
@@ -93,7 +91,7 @@ credentials:
 # (省略)
 ```
 
-## Streamlitの実行
+# Streamlitの実行
 
 user_info.csv のidとpassword
 
